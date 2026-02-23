@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Universo Pio Pio ❤️🐥</title>
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family: 'Segoe UI', sans-serif;
+background: radial-gradient(circle at top, #1a1a2e, #0f0c29);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+/* Fondo estrellas animadas */
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+from{opacity:0.2;}
+to{opacity:1;}
+}
+
+.section{
+padding:60px 20px;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h1{
+font-size:40px;
+margin-top:60px;
+}
+
+.highlight{
+color:#ff4d6d;
+font-weight:bold;
+}
+
+.love-languages{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:20px;
+}
+
+.love-languages span{
+background:rgba(255,77,109,0.2);
+padding:10px 15px;
+border-radius:20px;
+}
+
+.button{
+display:inline-block;
+margin-top:30px;
+padding:12px 25px;
+background:#ff4d6d;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+</style>
+</head>
+<body>
+
+<h1>Mi Universo se llama <span class="highlight">Pio Pio ❤️🐥</span></h1>
+
+<div class="section">
+<h2>No eres una opción.</h2>
+<p>Eres una elección constante. Siempre te elijo. Siempre eres mi prioridad.</p>
+</div>
+
+<div class="section">
+<h2>Cosas que amo de ti</h2>
+<p>Me gusta tu risa.<br>
+Me gusta tu voz.<br>
+Me gusta escucharte cuando te emocionas.<br>
+Me gusta cómo cambiaste mi tono de notificación y ahora cada sonido me hace sonreír.<br>
+Me gusta todo de ti.</p>
+</div>
+
+<div class="section">
+<h2>Te amo en todos los idiomas</h2>
+<div class="love-languages">
+<span>Te amo 🇪🇸</span>
+<span>I love you 🇺🇸</span>
+<span>Je t'aime 🇫🇷</span>
+<span>Ti amo 🇮🇹</span>
+<span>Ich liebe dich 🇩🇪</span>
+<span>Eu te amo 🇧🇷</span>
+<span>愛してる 🇯🇵</span>
+<span>사랑해 🇰🇷</span>
+<span>Я тебя люблю 🇷🇺</span>
+<span>我爱你 🇨🇳</span>
+<span>Seni seviyorum 🇹🇷</span>
+<span>Te iubesc 🇷🇴</span>
+<span>Jeg elsker deg 🇳🇴</span>
+</div>
+</div>
+
+<div class="section">
+<h2>Eres especial</h2>
+<p>No solo eres importante. Eres único.<br>
+Eres esa persona que quiero en mis días buenos y también en los difíciles.<br>
+Gracias por existir, mi Pio Pio ❤️🐥</p>
+</div>
+
+<a href="https://www.youtube.com/embed/a_wBQrUdcvk?autoplay=1&loop=1&playlist=a_wBQrUdcvk" 
+target="_blank" class="button">🎵 Nuestra canción</a>
+
+<script>
+
+/* Animación aparición secciones */
+const sections=document.querySelectorAll(".section");
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+const top=sec.getBoundingClientRect().top;
+if(top<window.innerHeight-100){
+sec.classList.add("show");
+}
+});
+});
+
+/* Crear estrellas */
+for(let i=0;i<150;i++){
+let star=document.createElement("div");
+star.className="star";
+star.style.top=Math.random()*100+"vh";
+star.style.left=Math.random()*100+"vw";
+star.style.animationDuration=(2+Math.random()*4)+"s";
+document.body.appendChild(star);
+}
+
+</script>
+
+</body>
+</html>
